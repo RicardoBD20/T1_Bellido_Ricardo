@@ -1,0 +1,16 @@
+[
+  {
+    "titulo": "Diseñar Base de Datos",
+    "descripcion": "Crear modelo ER y scripts SQL",
+    "estado": "PENDIENTE",
+    "prioridad": "ALTA",
+    "proyectoId": 1
+  },
+  {
+    "titulo": "Crear Mockups",
+    "descripcion": "Diseñar pantallas de login y home",
+    "estado": "EN_PROGRESO",
+    "prioridad": "MEDIA",
+    "proyectoId": 2
+  }
+]
